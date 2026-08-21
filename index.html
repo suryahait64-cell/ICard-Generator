@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICard Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to ICard Genaretor</h1>
+    </header>
+    <main>
+        <h2>Enter your details here to Generate your ICard</h2>
+        <form action="fetchData" method="GET" id="details">
+            <input type="text" placeholder="Full Name" id="fullName" name="fullName" required>
+            <div class="file-upload-container">
+                <label for="image-upload" class="custom-file-upload">Upload Photo</label>
+                <input type="file" id="image-upload" name="image" required>
+                <button type="button" id="photoUpload" class="action-upload-btn">Upload</button>
+            </div>
+            <div class="file-upload-container">
+                <label for="signature-upload" class="custom-file-upload">Upload Signature</label>
+                <input type="file" id="signature-upload" name="signature" required>
+                <button type="button" class="action-upload-btn">Upload</button>
+            </div>
+            <input type="date" id="birthday" name="birthDate" placeholder="Date of Birth" class="date-placeholder" required>
+            <input type="text" placeholder="College Name" id="collegeName" name="college" required>
+            <input type="number" placeholder="Student ID" id="studentId" name="id" required>
+            <input type="text" placeholder="Roll Number" id="roll-no" name="roll" required>
+            <input type="text" placeholder="Branch Name" id="branchName" name="branch" required>
+            <input type="number" name="phoneNO" id="mobileNo" placeholder="Mobile Number" required>
+            <input type="text" name="address" id="fullAddress" placeholder="Address" required>
+            <input type="text" name="bloodGroup" id="BloodGroup" placeholder="Blood Group" required>
+            <button type="submit" id="getCard">GET ICARD</button>
+
+        </form>
+    </main>
+    <footer>
+        <h4>@Created on 2026</h4>
+        <p>Official website to create ICard Profetionally</p>
+    </footer>
+    <script src="genarate.js"></script>
+</body>
+</html>

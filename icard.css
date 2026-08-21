@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: auto !important;
+    width: 100vw;
+    overflow-x: hidden;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 90px;
+    width: 100vw;
+    background: radial-gradient(ellipse at top, #0c0404 0%, #711e1e 85%);
+    color: #fff;
+}
+
+a {
+    position: absolute;
+    right: 30px;
+    top: 40px;
+    text-decoration: none;
+    color: #fff;
+    background: #b14242;
+    padding: 10px;
+}
+
+main {
+    height: 700px;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    justify-content: center;
+    background: radial-gradient(ellipse at top, #2e1010 20%, #681c1c 90%);
+}
+
+.icard-front {
+    height: 500px;
+    width: 400px;
+    margin-bottom: 90px;
+    background: #092f40;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    color: #fff;
+}
+
+.college {
+    display: flex;
+    height: 80px;
+    width: 100%;
+}
+
+.photo {
+    height: 160px;
+    width: 130px;
+    background: #e78e8e
+}
+
+.photo img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
+.signature {
+    height: 50px;
+    width: 130px;
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    background-color: #c96868;
+}
+
+.signature img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+.details {
+    height: auto !important;
+    width: 360px;
+    margin-top: 15px;
+    gap: 20px;
+}
+
+.name {
+    display: flex;
+    margin-bottom: 5px;
+}
+
+.branch {
+    display: flex;
+    margin-bottom: 5px;
+}
+.id {
+    display: flex;
+    margin-bottom: 5px;
+    padding-right: 20px;
+}
+.rollNo {
+    display: flex;
+    margin-bottom: 5px;
+}
+
+.DOB {
+    display: flex;
+    margin-bottom: 5px;
+}
+
+.icard-back {
+    height: 500px;
+    width: 400px;
+    margin-bottom: 90px;
+    background: #092f40;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+    color: #fff;
+}
+
+.address {
+    display: flex;
+    margin-bottom: 10px;
+}
+.phone {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.bloodGroup {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.vaild {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+h3 {
+    margin-right: 10px;
+}
+
+footer {
+    height: 200px;
+    width: 100vw;
+    background: #221616;
+    color: #696161;
+    display: felx;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding-top: 30px;
+}
